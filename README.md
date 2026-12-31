@@ -1,0 +1,1 @@
+Explore an open-world New York City! Drive through Manhattan, walk the streets, visit buildings and shops, discover landmarks, board ferries and experience dynamic weather, traffic and unexpected city events. Your adventure, your city!
